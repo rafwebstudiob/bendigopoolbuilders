@@ -14,6 +14,7 @@ Bendigo Pool Builders (https://bendigopoolbuilders.com.au/) is a free referral a
 - https://bendigopoolbuilders.com.au/ — Homepage and quote form
 - https://bendigopoolbuilders.com.au/pool-types/ — Pool types
 - https://bendigopoolbuilders.com.au/pool-costs/ — Pool costs
+- https://bendigopoolbuilders.com.au/pool-cost-calculator/ — Pool cost calculator: estimated price range from published Australian cost guides (estimate only)
 - https://bendigopoolbuilders.com.au/vic-pool-fencing-approvals/ — VIC fencing & approvals
 - https://bendigopoolbuilders.com.au/pool-builders-strathdale/ — Pool builders in Strathdale
 - https://bendigopoolbuilders.com.au/pool-builders-strathfieldsaye/ — Pool builders in Strathfieldsaye
